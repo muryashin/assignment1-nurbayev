@@ -1,0 +1,47 @@
+[
+  {
+    "id": "47d931fe-3d0e-46d9-bef8-3eaa5a590419",
+    "name": "Aida Omar",
+    "email": "aida@example.com",
+    "phone": "+1 202 555 0100",
+    "group": "friends",
+    "createdAt": "2026-12-20T15:30:06.574Z",
+    "updatedAt": "2026-12-20T15:30:06.574Z"
+  },
+  {
+    "id": "88a0f97e-407c-4e9f-ad3a-b86788506d4e",
+    "name": "Timur Ilyas",
+    "email": "timur@example.com",
+    "phone": "+1 202 555 0101",
+    "group": "work",
+    "createdAt": "2026-12-20T15:30:06.574Z",
+    "updatedAt": "2026-12-20T15:30:06.574Z"
+  },
+  {
+    "id": "e3139fc6-c9e9-4bdb-bec4-2e43f2322f03",
+    "name": "Dana Ali",
+    "email": "dana@example.com",
+    "phone": "+1 202 555 0102",
+    "group": "family",
+    "createdAt": "2026-12-20T15:30:06.574Z",
+    "updatedAt": "2026-12-20T15:30:06.574Z"
+  },
+  {
+    "id": "54d21229-4bc1-442a-92e4-d22ddb69b881",
+    "name": "Amir Khan",
+    "email": "amir@example.com",
+    "phone": "+1 202 555 0103",
+    "group": "friends",
+    "createdAt": "2026-12-20T15:30:06.574Z",
+    "updatedAt": "2026-12-20T15:30:06.574Z"
+  },
+  {
+    "id": "61edf6ed-3a67-4d23-a1a7-763b15141c5f",
+    "name": "Sara Aman",
+    "email": "sara@example.com",
+    "phone": "+1 202 555 0104",
+    "group": "work",
+    "createdAt": "2026-12-20T15:30:06.574Z",
+    "updatedAt": "2026-12-20T15:30:06.574Z"
+  }
+]
