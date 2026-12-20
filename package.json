@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-nurbayev",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contacts API for Web Technologies 2, variant 8",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {}
+}
